@@ -13,7 +13,7 @@ public class Grafo
         _adjacencia = new Dictionary<string, List<string>>();
     }
 
-    // Adiciona uma pessoa (vértice)
+    /Adiciona uma pessoa (vértice)
     public void AdicionarPessoa(string nome)
     {
         if (!_adjacencia.ContainsKey(nome))
@@ -22,18 +22,18 @@ public class Grafo
         }
     }
 
-    // Adiciona uma amizade (aresta)
+    /Adiciona uma amizade (aresta)
     public void AdicionarAmizade(string pessoa1, string pessoa2)
     {
         AdicionarPessoa(pessoa1);
         AdicionarPessoa(pessoa2);
 
-        // Conexão nos dois sentidos
+        /Conexão nos dois sentidos
         _adjacencia[pessoa1].Add(pessoa2);
         _adjacencia[pessoa2].Add(pessoa1);
     }
 
-    // Exibe as pessoas e suas amizades
+    /Exibe as pessoas e suas amizades
     public void Imprimir()
     {
         foreach (var pessoa in _adjacencia)
