@@ -1,6 +1,3 @@
-# Estrutura-de-Dados-3
-TED - O código
-
 
 using System;
 using System.Collections.Generic;
